@@ -1,0 +1,16 @@
+/* Site-specific overrides for Solid State */
+#banner{background-image:linear-gradient(to top,rgba(46,49,65,.55),rgba(46,49,65,.55)),url("../../images/cosmic-web-banner.jpg");background-size:cover;background-position:center}
+#banner .credit{font-size:.7em;opacity:.7;margin-top:2em}
+.publications{padding-left:1.5em}.publications li{margin:0 0 1.1em}
+.wrapper.spotlight .image img{aspect-ratio:1/1;object-fit:cover}
+.features .image img{width:100%;border-radius:.35em}
+.features .thumb{display:block;margin:0 auto 1.5em;height:6.5em;width:auto;max-width:9em;object-fit:contain}
+#orbit{position:fixed;right:120px;top:50%;width:0;height:0;pointer-events:none;z-index:50}
+#orbit .sat{position:absolute;width:72px;left:-36px;top:-41px;will-change:transform}
+@media(max-width:1250px){#orbit{display:none}}
+.features.resources article{width:calc(33.3333% - 2.5em);margin:0 1.25em 2.5em;text-align:left}
+.features.resources article .image{display:block;margin-bottom:.75em}
+.features.resources article .image img{aspect-ratio:4/3;object-fit:cover}
+.features.resources article p{font-size:.9em;margin:0}
+@media(max-width:980px){.features.resources article{width:calc(50% - 2.5em)}}
+@media(max-width:736px){.features.resources article{width:100%;margin:0 0 2em}}
